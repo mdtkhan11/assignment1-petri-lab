@@ -29,4 +29,6 @@ public Microbe(String name, String species, int energy,double size){
         this.size = 1.0;
     }
 }
+public Microbe(String name,String species){
+    this(name,species,50, 1.0);}
 }
